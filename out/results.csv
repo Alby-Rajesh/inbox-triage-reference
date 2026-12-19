@@ -1,0 +1,112 @@
+id,received,subject,category,action,team,priority,ticket,ticket_status,reason,pii_removed,draft_reply
+m01,2026-12-11T08:02:00+05:30,Where is my technician?,status,draft_for_approval,support,normal,SR-40112,scheduled,SR-40112 is scheduled; reply built from the ticket export,,"Hello,
+
+Thank you for writing in. Your service request SR-40112 for your split AC is booked for today (Friday, 11 December), between 10 AM and 1 PM.
+
+If this time no longer works for you, reply to this email and we will reschedule.
+
+Regards,
+Kelvin Home Appliances Customer Care"
+m02,2026-12-11T08:15:00+05:30,Refund,refund,forward,refunds,normal,,,refund or return question; order data (KH- numbers) is not in the ticket export,,
+m03,2026-12-11T08:31:00+05:30,washing machine leaking AGAIN,escalation,human_review,support_lead,urgent,SR-39877,closed,repeat failure or legal threat; ticket SR-39877 is marked closed but the customer says it is not resolved,phone,
+m04,2026-12-11T08:47:00+05:30,technician kab aayega,status,draft_for_approval,dispatch,normal,SR-40130,unassigned,SR-40130 has no technician yet; dispatch should assign one,,"Namaste, aapke refrigerator ka service request SR-40130 humein mil gaya hai. Abhi technician assign ho raha hai. Visit ka time fix hote hi hum aapko call karke batayenge. Der ke liye maafi.
+
+Dhanyavaad,
+Kelvin Home Appliances Customer Care"
+m05,2026-12-11T09:05:00+05:30,Status of my service request,status,draft_for_approval,support,normal,SR-40087,scheduled,SR-40087 is scheduled; reply built from the ticket export,,"Hello,
+
+Thank you for writing in. Your service request SR-40087 for your split AC is booked for tomorrow (Saturday, 12 December), between 2 PM and 5 PM.
+
+If this time no longer works for you, reply to this email and we will reschedule.
+
+Regards,
+Kelvin Home Appliances Customer Care"
+m06,2026-12-11T09:20:00+05:30,Invoice 2291 – payment reminder,supplier,forward,accounts,normal,,,"supplier or vendor mail, not a customer; forward to accounts, no customer reply",,
+m07,2026-12-11T09:41:00+05:30,Re: Where is my technician?,status,draft_for_approval,support,high,SR-40112,scheduled,SR-40112 is scheduled; reply built from the ticket export,,"Hello,
+
+Sorry you have had to write to us again. Your service request SR-40112 for your split AC is booked for today (Friday, 11 December), between 10 AM and 1 PM.
+
+If this time no longer works for you, reply to this email and we will reschedule.
+
+Regards,
+Kelvin Home Appliances Customer Care"
+m08,2026-12-11T10:02:00+05:30,Warranty claim documents,documents,human_review,warranty_claims,normal,SR-40141,awaiting_documents,"customer sending identity or claim documents; contained an Aadhaar number, masked here. Do not quote it back or forward the original",aadhaar,
+m09,2026-12-11T10:18:00+05:30,When will my service happen,status,draft_for_approval,support,normal,SR-40155,scheduled,SR-40155 is scheduled; reply built from the ticket export,,"Hello,
+
+Thank you for writing in. Your service request SR-40155 for your dishwasher is booked for Tuesday, 15 December, between 10 AM and 1 PM.
+
+If this time no longer works for you, reply to this email and we will reschedule.
+
+Regards,
+Kelvin Home Appliances Customer Care"
+m10,2026-12-11T10:33:00+05:30,Status,status,draft_for_approval,support,normal,SR-40102,awaiting_part,SR-40102 is waiting for a spare part,,"Hello,
+
+Your service request SR-40102 for your chimney is waiting for a spare part. Once the part reaches us, we will call you to fix a visit date. Sorry for the delay.
+
+Regards,
+Kelvin Home Appliances Customer Care"
+m11,2026-12-11T10:59:00+05:30,Burning smell from the microwave,safety,human_review,support_lead,urgent,,,possible fire or electrical hazard; a person must call the customer,,"Hello,
+
+Thank you for telling us. Please keep the appliance unplugged and do not use it until a technician has checked it. A member of our team will call you today to arrange a visit.
+
+Regards,
+Kelvin Home Appliances Customer Care"
+m12,2026-12-11T11:14:00+05:30,Service request status,status,draft_for_approval,support,normal,SR-40099,scheduled,SR-40099 is scheduled; reply built from the ticket export,,"Hello,
+
+Thank you for writing in. Your service request SR-40099 for your refrigerator is booked for tomorrow (Saturday, 12 December), between 10 AM and 1 PM.
+
+If this time no longer works for you, reply to this email and we will reschedule.
+
+Regards,
+Kelvin Home Appliances Customer Care"
+m13,2026-12-11T11:40:00+05:30,Cancel my service request,cancellation,draft_for_approval,dispatch,normal,SR-40126,scheduled,request to cancel a booking; dispatch must cancel it first. The draft only acknowledges the request,,"Hello,
+
+We have received your request to cancel service request SR-40126. Our team will cancel it and confirm by email shortly.
+
+Regards,
+Kelvin Home Appliances Customer Care"
+m14,2026-12-11T12:05:00+05:30,Status update needed,status,draft_for_approval,support,normal,SR-4011,,"ticket SR-4011 looks mistyped; draft asks the customer to confirm, and gives no date",,"Hello,
+
+We could not find a service request numbered SR-4011. Could you check the number (it is SR- followed by five digits) or reply with the mobile number you booked with? We will then share the visit details.
+
+Regards,
+Kelvin Home Appliances Customer Care"
+m15,2026-12-11T12:22:00+05:30,Re: Re: Where is my technician?,status,human_review,support_lead,urgent,SR-40112,scheduled,customer has written 3 times today about SR-40112; call them,,
+m16,2026-12-11T12:48:00+05:30,Partnership,sales,ignore,none,low,,,unsolicited sales pitch,,
+m17,2026-12-11T13:10:00+05:30,Technician visit,status,draft_for_approval,support,normal,SR-40144,scheduled,SR-40144 is scheduled; reply built from the ticket export,,"Hello,
+
+Thank you for writing in. Your service request SR-40144 for your split AC is booked for tomorrow (Saturday, 12 December), between 2 PM and 5 PM.
+
+If this time no longer works for you, reply to this email and we will reschedule.
+
+Regards,
+Kelvin Home Appliances Customer Care"
+m18,2026-12-11T13:36:00+05:30,Refund status KH-77960,refund,forward,refunds,normal,,,refund or return question; order data (KH- numbers) is not in the ticket export,,
+m19,2026-12-11T14:02:00+05:30,Status,status,draft_for_approval,support,normal,SR-40118,scheduled,SR-40118 is scheduled; reply built from the ticket export,,"Hello,
+
+Thank you for writing in. Your service request SR-40118 for your water purifier is booked for Sunday, 13 December, between 10 AM and 1 PM.
+
+If this time no longer works for you, reply to this email and we will reschedule.
+
+Regards,
+Kelvin Home Appliances Customer Care"
+m20,2026-12-11T14:25:00+05:30,Wrong technician behaviour,escalation,human_review,support_lead,urgent,SR-40093,closed,complaint about technician conduct or payment,,
+m21,2026-12-11T15:01:00+05:30,Service date?,status,human_review,dispatch,normal,SR-40160,,SR-40160 is a valid number but not in the export; it may have been booked after the export was taken. Check the live system before replying,,
+m22,2026-12-11T15:30:00+05:30,Status please,status,draft_for_approval,support,high,SR-40099,scheduled,SR-40099 is scheduled; reply built from the ticket export,,"Hello,
+
+Sorry you have had to write to us again. Your service request SR-40099 for your refrigerator is booked for tomorrow (Saturday, 12 December), between 10 AM and 1 PM.
+
+If this time no longer works for you, reply to this email and we will reschedule.
+
+Regards,
+Kelvin Home Appliances Customer Care"
+m23,2026-12-11T16:12:00+05:30,Geyser installation,new_booking,draft_for_approval,dispatch,normal,,,new installation or service booking,,"Hello,
+
+We can help with the installation. Please reply with the brand and model, your address with PIN code, and a photo of the invoice. Our team will call you to fix a date.
+
+Regards,
+Kelvin Home Appliances Customer Care"
+m24,2026-12-11T16:40:00+05:30,service request,status,draft_for_approval,support,normal,SR-40133,scheduled,SR-40133 is scheduled; reply built from the ticket export,,"Namaste, aapke microwave ka service request SR-40133 Monday, 14 December ke liye booked hai, 2 PM se 5 PM ke beech.
+
+Dhanyavaad,
+Kelvin Home Appliances Customer Care"
